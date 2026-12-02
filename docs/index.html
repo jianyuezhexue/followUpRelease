@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112d2a">
+  <meta name="description" content="开团秒跟，让领队和队员在同一张轨迹地图上查看彼此的位置。">
+  <title>开团秒跟 · 下载</title>
+  <style>
+    :root { color-scheme: light; --pine: #112d2a; --mint: #78e2cf; --paper: #f8f6ef; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--pine); background: var(--paper); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { max-width: 960px; margin: auto; }
+    .hero { position: relative; isolation: isolate; overflow: hidden; padding: 28px clamp(22px,6vw,64px) 36px; color: var(--paper); background: var(--pine); }
+    .photo { position: absolute; right: 0; bottom: 0; width: 64%; height: 100%; object-fit: cover; object-position: 60% 60%; z-index: -2; }
+    .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#112d2a 25%,rgba(17,45,42,.85) 40%,transparent 72%); }
+    header { display: flex; align-items: center; gap: 9px; font-weight: 700; }
+    header img { width: 36px; height: 29px; }
+    h1 { font-size: clamp(48px,7vw,76px); line-height: 1.12; letter-spacing: -.045em; margin: 76px 0 18px; }
+    h1 span { color: var(--mint); }
+    .intro { font-size: 15px; line-height: 1.8; margin: 0; }
+    .install { padding: 32px clamp(22px,6vw,64px) 40px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 28px; }
+    h2 { margin: 0 0 18px; font-size: 23px; letter-spacing: -.04em; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .action { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 1px solid #61736a; border-radius: 8px; font: inherit; font-weight: 650; color: var(--pine); text-decoration: none; background: transparent; }
+    .primary { background: var(--pine); border-color: var(--pine); color: white; }
+    .action:disabled { color: #55645c; border-color: #a5afa6; }
+    .action:focus-visible { outline: 3px solid #138575; outline-offset: 3px; }
+    .primary:hover { background: #24504a; }
+    .note, figcaption { font-size: 13px; line-height: 1.6; color: #53635b; }
+    .note { margin: 12px 0 0; }
+    figure { margin: 0; text-align: center; }
+    figure img { display: block; width: 116px; height: 116px; margin: auto; image-rendering: pixelated; }
+    figcaption { margin-top: 5px; }
+    @media (max-width: 640px) {
+      .hero { padding-top: 21px; padding-bottom: 24px; }
+      .photo { width: 100%; object-position: center 47%; }
+      .hero::before { background: linear-gradient(180deg,rgba(8,30,28,.58),transparent 28%,rgba(8,30,28,.12) 42%,rgba(8,30,28,.95) 86%); }
+      h1 { margin-top: clamp(142px,39vw,214px); font-size: clamp(43px,11vw,61px); margin-bottom: 12px; }
+      .install { display: block; padding-top: 23px; }
+      .actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .action { padding: 0 6px; }
+      figure { margin: 23px auto 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <img class="photo" src="./assets/ridge.webp" alt="两位徒步者沿着山脊向上走">
+      <header><img src="./assets/logo.svg" alt="">开团秒跟</header>
+      <h1 id="headline">山路有岔，<br><span>队友在哪？</span></h1>
+      <p class="intro">领队导入路线，队员扫码入队。<br>打开同一张轨迹地图，就能看见彼此的位置。</p>
+    </section>
+    <section class="install" aria-labelledby="download">
+      <div>
+        <h2 id="download">下载开团秒跟</h2>
+        <div class="actions">
+          <a class="action primary" href="https://github.com/jianyuezhexue/followUpRelease/releases/latest/download/followup.apk">安卓下载 <span aria-hidden="true">↓</span></a>
+          <button class="action" disabled aria-describedby="availability">iOS 下载</button>
+        </div>
+        <p class="note" id="availability">安卓下载 APK 安装。iOS 内测待开放。</p>
+      </div>
+      <figure>
+        <img src="./assets/download-qr.png" width="116" height="116" alt="统一下载页二维码">
+        <figcaption>扫码打开下载页</figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
